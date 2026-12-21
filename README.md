@@ -82,14 +82,14 @@ The database consists of three main tables:
 
 ## Selected Query Results
 
-The `[results](results)` folder contains selected exported analysis results:
+The [results](results/) folder contains selected exported analysis results:
 
 - Monthly Revenue
 - Book Ranking by Genre
 
 ## Screenshots
 
-The `screenshots` folder contains selected screenshots of database tables, data validation, and SQL analysis results.
+The [screenshots](screenshots/) folder contains selected screenshots of database tables, data validation, and SQL analysis results.
 
 ## Dataset
 
