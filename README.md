@@ -82,7 +82,7 @@ The database consists of three main tables:
 
 ## Selected Query Results
 
-The `results` folder contains selected exported analysis results:
+The `[results](results)` folder contains selected exported analysis results:
 
 - Monthly Revenue
 - Book Ranking by Genre
