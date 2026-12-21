@@ -11,7 +11,6 @@ The project demonstrates practical SQL skills, data validation, data aggregation
 - **Database:** PostgreSQL
 - **SQL Environment:** pgAdmin 4
 - **Language:** SQL
-- **Version Control:** GitHub
 
 ## Database Structure
 
