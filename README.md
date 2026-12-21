@@ -75,10 +75,10 @@ The database consists of three main tables:
 ## Project Files
 
 - [Database and tables Creation](SQL/01_database_and_table_creation.sql)
-- [Data Validation](SQL/02_data_validation.sql)
-- [Basic SQL Analysis](SQL/03_basic_analysis.sql)
-- [Advanced SQL Analysis](SQL/04_advanced_analysis.sql)
-- [Data Import Instructions](data_import_instructions.md)
+- [Data Validation](SQL/02_Data_validation.sql)
+- [Basic SQL Analysis](SQL/03_Basic_SQL_analysis.sql)
+- [Advanced SQL Analysis](SQL/04_Advanced_SQL_analysis.sql)
+- [Data Import Instructions](SQL/data_import_instructions.md)
 
 ## Selected Query Results
 
