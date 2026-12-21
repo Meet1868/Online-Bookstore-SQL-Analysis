@@ -99,7 +99,7 @@ The project uses three CSV datasets:
 - Customers.csv
 - Orders.csv
 
-See the [dataset folder](dataset/) for the files.
+See the [dataset folder](Dataset/) for the files.
 
 ## Conclusion
 
